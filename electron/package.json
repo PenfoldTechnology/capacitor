@@ -28,7 +28,7 @@
     "@types/lodash": "^4.14.104",
     "jest": "^24.0.0",
     "rimraf": "^2.6.1",
-    "rollup": "^0.52.0",
+    "rollup": "^4.59.0",
     "rollup-plugin-node-resolve": "^3.0.3",
     "ts-jest": "^21.2.4",
     "tslib": "^1.9.0",
